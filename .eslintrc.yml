@@ -8,7 +8,7 @@ plugins:
 
 extends:
   - "eslint:recommended"
-  - "plugin:node/recommended"
+  - "plugin:n/recommended"
 
 parserOptions:
   ecmaVersion: 2020
@@ -29,5 +29,8 @@ rules:
   semi: [ error, always ]
   space-infix-ops: [ error ]
   strict: [ error, "global" ]
+  n/no-unsupported-features/es-syntax: [ error, { version: ">=24.0.0" } ]
+  n/no-unsupported-features/es-builtins: [ error, { version: ">=24.0.0" } ]
+  n/no-unsupported-features/node-builtins: [ error, { version: ">=24.0.0" } ]
   no-shadow: error
   no-only-tests/no-only-tests: [ error ]
